@@ -1,0 +1,11 @@
+user_id,timestamp,day,time,dish,cuisine,veg_nonveg,price,rating,days_since_last_order,low_engagement
+103,2026-02-26 02:34:44.524634,Thursday,breakfast,Pongal,South Indian,veg,151,4.2,12,1
+122,2026-02-26 18:34:44.527339,Thursday,dinner,Noodles,Chinese,veg,167,4.2,4,0
+152,2026-03-14 19:34:44.527616,Saturday,dinner,Shawarma,Arabic,nonveg,373,3.4,1,0
+21,2026-03-17 05:34:44.527864,Tuesday,breakfast,Idli,South Indian,veg,101,3.9,12,1
+49,2026-02-19 07:34:44.528104,Thursday,breakfast,Uttapam,South Indian,veg,267,3.9,14,1
+175,2026-02-15 22:34:44.528289,Sunday,dinner,Pizza,Italian,nonveg,399,3.1,8,1
+51,2026-03-10 20:34:44.528449,Tuesday,dinner,Biryani,North Indian,nonveg,246,4.9,1,0
+60,2026-03-03 23:34:44.528589,Tuesday,dinner,Butter Chicken,North Indian,nonveg,344,3.2,9,1
+84,2026-02-18 02:34:44.528712,Wednesday,breakfast,Uttapam,South Indian,veg,343,3.3,14,1
+81,2026-03-13 23:34:44.528846,Friday,dinner,Pizza,Italian,veg,81,4.0,13,1

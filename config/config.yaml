@@ -1,0 +1,28 @@
+# Food Recommendation System Configuration
+
+## Model Configuration
+random_state: 42
+test_size: 0.2
+n_estimators: 100
+
+## Recommendation Settings
+k_recommendations: 3
+churn_threshold: 0.5
+
+## Data Settings
+augmentation_multiplier: 50
+
+## Features
+categorical_features:
+  - day
+  - time
+  - cuisine
+  - veg_nonveg
+  - price_category
+
+numerical_features:
+  - price
+  - rating
+  - days_since_last_order
+  - hour
+  - is_weekend
